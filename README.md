@@ -1,14 +1,14 @@
-<h2 align="center">Tech Stack</h2>
+<a href="https://williambgronsberg.no"><img src="assets/hero.svg" width="100%" alt="William Berge Grønsberg. Web designer and developer in Porsgrunn and Skien. I run Grønsberg Development."></a>
 
-<p align="center">
- 
+<a href="https://williambgronsberg.no/projects"><img src="assets/website.svg" width="100%" alt="Visit williambgronsberg.no to see all my projects"></a>
 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
+### Projects
 
+<a href="https://williambgronsberg.no/p/tavla"><img src="assets/tavla.svg" width="100%" alt="tavla.no, a coding classroom in the browser for Norwegian schools. Built with TypeScript, Python, FastAPI and Postgres."></a>
+
+<p>
+<a href="https://williambgronsberg.no/p/chesscore"><img src="assets/chesscore.svg" width="49%" alt="ChessCore, chess in the terminal against an AI opponent. Built with Python and Stockfish."></a>
+<a href="https://williambgronsberg.no/p/fjellro"><img src="assets/fjellro.svg" width="49%" align="right" alt="Fjellro, booking for mountain cabins in Norway. Built with Vue, TypeScript and Firebase."></a>
 </p>
 
----
-
-
-
-
+I also work with JavaScript, PHP, Laravel and PowerShell.
