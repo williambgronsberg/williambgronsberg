@@ -59,11 +59,12 @@ def lines(rows, x, y, size, lead, **kw):
     return "".join(text(r, x, y + i * lead, size, **kw) for i, r in enumerate(rows))
 
 
-def save(name, w, h, label, body, css="", radius=20):
+def save(name, w, h, label, body, css="", radius=20, gap=(0, 0)):
+    # gap: clear space left and right of the card, so two cards can sit side by side on GitHub
     still = "@media (prefers-reduced-motion:reduce){*{animation:none!important}}" if css else ""
     style = f"<style>{css}{still}</style>" if css else ""
     (OUT / name).write_text(
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" role="img" aria-label="{escape(label)}">{style}'
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-gap[0]} 0 {w + sum(gap)} {h}" role="img" aria-label="{escape(label)}">{style}'
         f'<clipPath id="card"><rect width="{w}" height="{h}" rx="{radius}"/></clipPath><g clip-path="url(#card)">{body}</g></svg>\n')
 
 
@@ -141,7 +142,7 @@ def chesscore():
     body += "".join(piece(g, c, 3) for c, g in enumerate("♜♞♝♛♚♝♞♜"))
     body += piece("♟", 4, 0, 'class="pawn"')
     save("chesscore.svg", 592, 520, "ChessCore, chess in the terminal against an AI opponent. Built with Python and Stockfish.", body,
-         ".pawn{animation:pawn 7s infinite}@keyframes pawn{0%,20%{transform:translateY(124px);animation-timing-function:cubic-bezier(.2,0,0,1)}28%,100%{transform:none}}")
+         ".pawn{animation:pawn 7s infinite}@keyframes pawn{0%,20%{transform:translateY(124px);animation-timing-function:cubic-bezier(.2,0,0,1)}28%,100%{transform:none}}", gap=(0, 12))
 
 
 def fjellro():
@@ -163,7 +164,7 @@ def fjellro():
     for i in range(4):
         a = [20, 22, 24, 27][i]
         css += f".d{i}{{animation:d{i} 8s infinite}}@keyframes d{i}{{0%,{a}%{{opacity:0}}{a + 1}%,100%{{opacity:1}}}}"
-    save("fjellro.svg", 592, 520, "Fjellro, booking for mountain cabins in Norway. Built with Vue, TypeScript and Firebase.", body, css)
+    save("fjellro.svg", 592, 520, "Fjellro, booking for mountain cabins in Norway. Built with Vue, TypeScript and Firebase.", body, css, gap=(12, 0))
 
 
 for draw in (hero, website, tavla, chesscore, fjellro):
